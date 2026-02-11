@@ -1,1 +1,1 @@
-
+I developed an AI Predictive Maintenance System that uses sensor data to predict machine failures in real-time, featuring a Streamlit web app with live simulation and interactive visualizations. This project demonstrates my skills in Python, machine learning, data analysis, web deployment, and GitHub version control, showcasing an end-to-end, portfolio-ready solution relevant for industrial applications.
